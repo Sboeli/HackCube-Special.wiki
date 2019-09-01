@@ -3,7 +3,7 @@
 ### `ATmega32u4` Installeren
 ### Hulpmiddelen -> Board
 ### selecteer `Arduino / Genuino Micro`
-! [] (https://user-images.githubusercontent.com/54687812/64081580-74390280-cd03-11e9-8abf-7c04d79ffc88.png)
+![]((https://user-images.githubusercontent.com/54687812/64081580-74390280-cd03-11e9-8abf-7c04d79ffc88.png))
 ### Sluit USB Micro aan onderste micro usb aansluiting boven de aan/uit knop 
 ### Hulpmiddelen -> Poort 
 ### selecteer de juiste com poort
